@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 function validateForm() {
   let name = document.getElementById("name").value.trim();
   let email = document.getElementById("email").value.trim();
@@ -34,3 +35,7 @@ function validateForm() {
   alert("Registration Successful!");
   return true;
 }
+=======
+let Name = "hii"
+console.log(Name);
+>>>>>>> js
